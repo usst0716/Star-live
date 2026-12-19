@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>STAR LIVE Login</title>
+<style>
+body {
+  margin: 0;
+  background: #101020;
+  color: white;
+  font-family: Arial;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+.login {
+  width: 85%;
+  max-width: 350px;
+  padding: 25px;
+  background: #20203b;
+  border-radius: 18px;
+  text-align: center;
+}
+h1 { color: gold; }
+input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 14px;
+  margin: 10px 0;
+  border: 0;
+  border-radius: 9px;
+}
+button {
+  width: 100%;
+  padding: 14px;
+  background: gold;
+  border: 0;
+  border-radius: 9px;
+  font-size: 17px;
+  font-weight: bold;
+}
+</style>
+</head>
+<body>
+<div class="login">
+<h1>⭐ STAR LIVE</h1>
+<h2>Welcome Back</h2>
+<input type="email" placeholder="Enter Email">
+<input type="password" placeholder="Enter Password">
+<button>LOGIN</button>
+<p>New User? Sign Up</p>
+</div>
+</body>
+</html>
